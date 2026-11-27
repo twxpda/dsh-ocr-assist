@@ -1,0 +1,11 @@
+- insert:
+    - id: ocr-assist
+      name: dsh-ocr-assist
+      config:
+        engine: auto
+        language: auto
+        minChars: 25
+        minCoverage: 0.012
+        maxChars: 20000
+        intakeDir: D:/AI/temp/ocr
+        keepDays: 7

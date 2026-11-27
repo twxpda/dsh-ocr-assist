@@ -1,0 +1,67 @@
+{
+  "name": "dsh-ocr-assist",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "图片预处理文字识别(ocr)省词元（token）：发送前在本地判断图片是否以文字为主，识别成文本再发送以节省大量词元（token）；图片不上传。Local image-preprocessing OCR for DeepSeek Harness that saves tokens.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "dependencies": {
+    "@gutenye/ocr-node": "^1.4.9",
+    "jimp": "^1.6.0"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "ocr",
+    "image-to-text",
+    "offline",
+    "省token",
+    "图片处理",
+    "图片预处理",
+    "图片ocr",
+    "图片文字识别"
+  ],
+  "author": {
+    "name": "全唐人狂朝",
+    "email": "twxpda@163.com"
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/twxpda/dsh-ocr-assist.git"
+  },
+  "bugs": {
+    "url": "https://github.com/twxpda/dsh-ocr-assist/issues"
+  },
+  "homepage": "https://github.com/twxpda/dsh-ocr-assist#readme"
+}

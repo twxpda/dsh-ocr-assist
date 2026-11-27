@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "title": "Image preprocessing OCR (saves tokens)",
+    "description": "Checks locally whether an attached image is mostly text, asks once, then sends the recognised text instead of the picture to save tokens. Everything runs offline."
+  },
+  "tools": {
+    "ocr_probe": "Probe image text density",
+    "ocr_image": "Read image text locally"
+  }
+}
